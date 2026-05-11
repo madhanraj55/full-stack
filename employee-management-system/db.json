@@ -1,0 +1,19 @@
+{
+  "employees": [
+    {
+      "name": "madhanraj",
+      "department": "IT",
+      "email": "madhanraj@gmail.com",
+      "salary": 50000,
+      "id": 5
+    },
+    {
+      "name": "rohan",
+      "department": "Cyber Security",
+      "email": "rohan32342@gmail.com",
+      "salary": 30000,
+      "id": 6
+    }
+  ],
+  "users": []
+}

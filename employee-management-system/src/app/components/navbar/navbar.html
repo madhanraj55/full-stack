@@ -1,0 +1,18 @@
+<nav class="navbar navbar-dark bg-dark px-3">
+  <a class="navbar-brand" routerLink="/">Employee Management System</a>
+
+  <div>
+
+
+    <ng-container *ngIf="authService.isLoggedIn(); else notLoggedIn">
+      <a class="btn btn-success me-2" routerLink="/employees">View Employees</a>
+      <a class="btn btn-success me-2" routerLink="/add-employee">Add Employee</a>
+      <button class="btn btn-danger" (click)="logout()">Logout</button>
+    </ng-container>
+
+    <ng-template #notLoggedIn>
+      <a class="btn btn-primary me-2" routerLink="/login">Login</a>
+      <a class="btn btn-secondary" routerLink="/register">Register</a>
+    </ng-template>
+  </div>
+</nav>
